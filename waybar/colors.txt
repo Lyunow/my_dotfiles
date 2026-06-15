@@ -1,0 +1,10 @@
+  --blackgr: #282828
+  --redgr: #cc241d;
+  --greengr: #99871a;
+  --yellowgr: #d79921;
+  --bluegr: #458588;
+  --purplegr: #b16286;
+  --aquagr: #689d6a;
+  --graygr: #a89984;
+  --textgr: #ebdbb2;
+  
